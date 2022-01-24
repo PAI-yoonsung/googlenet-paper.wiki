@@ -1,5 +1,7 @@
 # Going deeper with convolutions
 
+참고 링크: [GoogLeNet (Going deeper with convolutions) 논문 리뷰](https://phil-baek.tistory.com/entry/3-GoogLeNet-Going-deeper-with-convolutions-%EB%85%BC%EB%AC%B8-%EB%A6%AC%EB%B7%B0)
+
 ## Abstract
 
 이 논문에서는 ILSVRC14 에서 우승한 `인셉션`이라는 깊은 합성곱 신경망 구조를 소개할 것입니다.
